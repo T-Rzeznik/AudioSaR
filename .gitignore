@@ -1,0 +1,51 @@
+# Audio files and user data
+input_audio/*
+!input_audio/.gitkeep
+output_audio/*
+!output_audio/.gitkeep
+output_videos/*
+!output_videos/.gitkeep
+
+# Credentials
+credentials/
+*.json
+!requirements.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/
+
+# Claude Code local configuration
+.claude/
+
+# Development documentation (user-specific)
+CLAUDE.md
+DEVELOPMENT_STATUS.md
+ProjectOutline.md
+*.md
+!README.md
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log

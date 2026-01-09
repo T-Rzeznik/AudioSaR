@@ -1,0 +1,7 @@
+streamlit
+pydub
+pedalboard
+numpy
+seewav
+torch
+torchaudio
